@@ -46,4 +46,4 @@ The system consists of the following core modules:
 ### 🔧 Setup Steps  
 1️⃣ **Clone the Repository**  
 ```sh
-git clone https://github.com/yourusername/laundry-management-system.git
+git clone https://github.com/saicharan0623/laundry-management-system.git
