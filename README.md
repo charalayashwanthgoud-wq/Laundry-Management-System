@@ -1,8 +1,7 @@
 # 🧺 Laundry Management System  
 A **smart and efficient** solution to manage laundry orders, payments, and services with ease.
 
-![Laundry Management System](laundry.png)  
-*(Replace with an actual project screenshot or banner image)*  
+
 
 ## 📌 About the Project  
 The **Laundry Management System** is a web-based platform designed to automate and streamline laundry operations. It helps businesses manage customer orders, track payments, and optimize workflow, **eliminating manual processes** and **boosting efficiency**.
@@ -43,7 +42,4 @@ The system consists of the following core modules:
 - A web browser (Chrome, Firefox, Edge)  
 - A code editor (VS Code, Sublime, etc.)  
 
-### 🔧 Setup Steps  
-1️⃣ **Clone the Repository**  
-```sh
-git clone https://github.com/saicharan0623/laundry-management-system.git
+
